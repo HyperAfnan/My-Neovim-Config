@@ -44,6 +44,8 @@ keymap("i", "<A-h>", "<esc><C-w>hi")
 keymap("i", "<A-j>", "<esc><C-w>ji")
 keymap("i", "<A-k>", "<esc><C-w>ki")
 keymap("i", "<A-l>", "<esc><C-w>li")
+keymap("i", "jk", "<ESC>")
+keymap("i", "kj", "<ESC>")
 
 keymap("n", "<C-n>", ":cnext<CR>")
 keymap("n", "<C-p>", ":cprev<CR>")
