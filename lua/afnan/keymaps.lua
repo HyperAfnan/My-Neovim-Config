@@ -12,8 +12,6 @@ keymap("n", "<S-Tab>", ":bprev<CR>")
 
 keymap("n", "sv", ":vsplit %<CR>")
 
-keymap("n", "<S-q>", ":bd<CR>")
-
 keymap("n", "<C-f>", function()
 	Snacks.explorer()
 end)
